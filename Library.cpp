@@ -1,11 +1,7 @@
 #include "header.h"
 #include <iostream>
 using namespace std;
-// =====================================
-// PARENT OPERATIONS
-// =====================================
 
-// CREATE PARENT
 Game* createParent() {
     Game* newGame = new Game;
 
@@ -29,7 +25,7 @@ Game* createParent() {
     return newGame;
 }
 
-// INSERT PARENT
+
 void insertParent(List &L, Game* newGame) {
 
     if (findParent(L, newGame->id) != nullptr) {
@@ -57,7 +53,6 @@ void insertParent(List &L, Game* newGame) {
     }
 }
 
-// FIND PARENT
 Game* findParent(List &L, int id) {
 
     Game* current = L.first;
@@ -74,7 +69,6 @@ Game* findParent(List &L, int id) {
     return nullptr;
 }
 
-// DELETE PARENT
 void deleteParent(List &L, int id) {
 
     Game* current = L.first;
@@ -107,7 +101,6 @@ void deleteParent(List &L, int id) {
     }
 }
 
-// PRINT PARENT
 void printParent(List &L) {
 
     if (L.first == nullptr) {
@@ -134,11 +127,6 @@ void printParent(List &L) {
     }
 }
 
-// =====================================
-// CHILD OPERATIONS
-// =====================================
-
-// CREATE CHILD
 PlayHistory* createChild() {
 
     PlayHistory* newHistory = new PlayHistory;
@@ -193,7 +181,6 @@ void insertChild(Game* parent, PlayHistory* newHistory) {
     }
 }
 
-// FIND CHILD
 PlayHistory* findChild(List &L, int historyId) {
 
     Game* game = L.first;
@@ -217,7 +204,6 @@ PlayHistory* findChild(List &L, int historyId) {
     return nullptr;
 }
 
-// DELETE CHILD
 void deleteChild(Game* parent, int historyId) {
 
     if (parent == nullptr) {
@@ -347,10 +333,6 @@ void printAll(List &L) {
         }
     }
 }
-
-// =====================================
-// STATISTICS
-// =====================================
 
 void showStatistics(List &L) {
 

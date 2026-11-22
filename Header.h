@@ -3,18 +3,16 @@
 #include <iostream>
 using namespace std;
 
-// CHILD
 struct PlayHistory {
     int historyId;
     string playerName;
     string playDate;
-    double hoursPlayed;
+    int hoursPlayed;
     string status;
 
     PlayHistory* next;
 };
 
-// PARENT
 struct Game {
     int id;
     string title;
@@ -25,11 +23,9 @@ struct Game {
     Game* next;
 };
 
-// LIST
 struct List {
     Game* first;
 };
-
 
 Game* createParent();
 void insertParent(List &L, Game* newGame);
@@ -37,7 +33,6 @@ void deleteParent(List &L, int id);
 Game* findParent(List &L, int id);
 void printParent(List &L);
 
-// CHILD OPERATIONS
 PlayHistory* createChild();
 void insertChild(Game* parent, PlayHistory* newHistory);
 void deleteChild(Game* parent, int historyId);
