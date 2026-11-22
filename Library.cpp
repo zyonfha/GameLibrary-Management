@@ -23,9 +23,6 @@ Game* createParent() {
     cout << "Genre: ";
     cin >> newGame->genre;
 
-    cout << "Release Year: ";
-    cin >> newGame->releaseYear;
-
     newGame->firstHistory = nullptr;
     newGame->next = nullptr;
 
@@ -103,7 +100,6 @@ void deleteParent(List &L, int id) {
             previous->next = current->next;
         }
 
-        // Lepaskan hubungan Parent dan Child
         current->firstHistory = nullptr;
         current->next = nullptr;
 
@@ -130,7 +126,6 @@ void printParent(List &L) {
             cout << "\nTitle        : " << current->title;
             cout << "\nDeveloper    : " << current->developer;
             cout << "\nGenre        : " << current->genre;
-            cout << "\nRelease Year : " << current->releaseYear;
 
             cout << "\n----------------------------------\n";
 
@@ -322,7 +317,6 @@ void printAll(List &L) {
             cout << "\nTitle     : " << game->title;
             cout << "\nDeveloper : " << game->developer;
             cout << "\nGenre     : " << game->genre;
-            cout << "\nYear      : " << game->releaseYear;
 
             cout << "\n\n[PLAY HISTORY]";
 

@@ -57,7 +57,6 @@ int main() {
                     cout << "Title     : " << result->title << "\n";
                     cout << "Developer : " << result->developer << "\n";
                     cout << "Genre     : " << result->genre << "\n";
-                    cout << "Year      : " << result->releaseYear << "\n";
                 } else {
                     cout << "Game tidak ditemukan!\n";
                 }

@@ -2,6 +2,7 @@
 #define HEADER_H_INCLUDED
 #include <iostream>
 using namespace std;
+
 // CHILD
 struct PlayHistory {
     int historyId;
@@ -19,7 +20,6 @@ struct Game {
     string title;
     string developer;
     string genre;
-    int releaseYear;
 
     PlayHistory* firstHistory;
     Game* next;
@@ -30,7 +30,7 @@ struct List {
     Game* first;
 };
 
-// PARENT OPERATIONS
+
 Game* createParent();
 void insertParent(List &L, Game* newGame);
 void deleteParent(List &L, int id);
@@ -44,10 +44,8 @@ void deleteChild(Game* parent, int historyId);
 PlayHistory* findChild(List &L, int historyId);
 void printChild(Game* parent);
 
-// DISPLAY ALL
 void printAll(List &L);
 
-// ADDITIONAL FEATURES
 void showStatistics(List &L);
 
 
