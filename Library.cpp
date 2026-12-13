@@ -534,7 +534,7 @@ void initDummyData(List &L) {
     h3->playerName = "Raja";
     h3->playDate = "2026-12-01";
     h3->hoursPlayed = 120.0;
-    h3->status = "Active";
+    h3->status = "Active dong";
     h3->next = nullptr;
     insertChild(g2, h3);
 
